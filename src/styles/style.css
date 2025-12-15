@@ -1,0 +1,333 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois+Shadow&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Great+Vibes&display=swap');
+
+:root {
+    --color-primario: #9a0353;
+    --color-secundario: hotpink;
+    --color-fondo: #F5F5DC;
+
+    --border-radius: 0.75rem; 
+    --grid-gap: 1.6rem; 
+    --padding : 3rem;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif; 
+    background-color: var(--color-fondo);
+    padding-top: 9rem;
+}
+
+#grid{
+        display: grid;
+        grid-template-columns: minmax(6rem, 1fr) repeat(8, minmax(min-content, 16rem)) minmax(6rem, 1fr);
+        grid-template-rows: repeat(4, min-content); 
+        grid-gap: var(--grid-gap); 
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-primario);
+    transition: color 0.3s ease;
+}
+
+header, footer {
+    grid-column: 1 / -1; 
+}
+
+main {
+    grid-column: 2 / 10; 
+    grid-row: 2 / 4;
+    padding: var(--padding);
+}
+
+header {
+    background-color: var(--color-primario);
+    padding: var(--padding);
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+}
+
+h1 {
+    color: var(--color-fondo);
+    font-size: 2.5rem;
+    margin-right: auto; 
+    margin-left: 1rem; 
+    font-family: "Bungee Shade", sans-serif;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex; 
+    gap: 3rem;
+}
+
+header nav a {
+    color: var(--color-fondo);
+    font-weight: 600rem;
+    padding: var(--padding);
+    position: relative;
+}
+
+#eslogan {
+    background-image: url(../img/barbie.png);
+    background-repeat: no-repeat;      
+    background-size: cover;      
+    background-position: top center;       
+    border: 0.1rem solid var(--color-secundario); 
+    border-radius: var(--border-radius);
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: "Jacques Francois Shadow", serif;
+    padding: 11rem;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.eslogan{
+    background-color: var(--color-fondo);
+    text-align: center;
+    border-radius: var(--border-radius);
+    width: 50rem;
+    margin-left: 25rem;
+    opacity: 50%;
+}
+
+.fechaInicio{
+    font-size: 1rem;
+    text-align: right;
+    margin-right: 2rem;
+}
+
+h2 {
+    margin-bottom: var(--padding);
+    font-size: 2rem;
+    font-weight: 700rem; 
+    color: var(--color-primario);
+    border-bottom: 0.1rem solid var(--color-secundario);
+    font-family: "Bungee Shade", sans-serif;
+    padding: var(--padding);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); 
+    gap: var(--padding);
+}
+
+article {
+    height: 26rem; 
+    position: relative;
+    perspective: 500rem; 
+    border-radius: var(--border-radius);
+    padding: 1.8rem;
+}
+
+.interior {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+}
+
+.tarjeta-volteable.volteada .interior {
+    transform: rotateY(180deg);
+}
+
+.frontal, .dorsal {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    padding: var(--padding);
+    border-radius: var(--border-radius);
+    background-color: var(--color-card);
+    border: 2px solid var(--color-primario);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dorsal {
+    transform: rotateY(180deg);
+    text-align: center;
+    justify-content: space-around;
+    background-color: var(--color-fondo);
+}
+
+.frontal i {
+    font-size: 3.5rem;
+    color: var(--color-primario);
+    margin-bottom: var(--padding);
+    margin-top: var(--padding);
+}
+
+.frontal p {
+    color: var(--color-text);
+    margin-bottom: var(--padding);
+}
+
+.frontal h3, .dorsal h3 {
+    color: var(--color-primario);
+    margin-bottom: var(--padding);
+    font-size: 1.2rem;
+}
+
+.dorsal p {
+    color: var(--color-text);
+}
+
+.frontal button, .dorsal button {
+    background-color: var(--color-secundario);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    margin-top: auto;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    width: 80%;
+    margin-bottom: 1rem;
+}
+
+.dorsal button{
+    margin-top: var(--padding);
+}
+
+.frontal button:hover, .dorsal button:hover {
+    background-color: var(--color-primario);
+}
+
+.favorito {
+    grid-column: span 2; 
+    background-color: rgb(250, 197, 224);
+}
+
+.favorito.volteada .interior{
+    transform: rotateY(180deg);
+}
+
+.favorito .frontal, .favorito .dorsal {
+    border: 0.2rem solid var(--color-primario); 
+}
+
+.iconos-fav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--padding);
+    margin-bottom: var(--padding);
+}
+
+.favorito i {
+    font-size: 1.5rem;
+    color: var(--color-primario);
+    line-height: 0.8rem;
+    margin-bottom: 0; 
+    margin-top: 1rem;
+}
+
+footer {
+    background-color: var(--color-primario);
+    color: var(--color-fondo);
+    padding: var(--padding);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.enlaces-redes-sociales a {
+    color: var(--color-fondo);
+    font-size: 1.5rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.enlaces-redes-sociales a:hover {
+    color: var(--color-secundario);
+}
+
+@media (max-width: 575px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-gap: var(--padding); 
+        padding-top: 6rem;
+    }
+
+    header, main, footer {
+        grid-column: 1 / -1; 
+        padding-left: var(--padding); 
+        padding-right: var(--padding);
+    }
+    
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem;
+    }
+
+    h1 {
+        align-items: center;
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    #eslogan {
+        padding: 6rem;
+        font-size: 1.5rem;
+    }
+
+    .eslogan {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr; 
+        gap: var(--padding);
+    }
+
+    .favorito {
+        grid-column: span 1; 
+    }
+
+    .cursos article {
+        height: 28rem;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: var(--padding);
+        text-align: center;
+    }
+
+    .enlaces-redes-sociales {
+        margin-top: 1rem;
+    }
+
+    .enlaces-redes-sociales a {
+        margin-left: var(--padding);
+        margin-right: var(--padding);
+    }
+
+    .enlaces-redes-sociales a:hover {
+        color: var(--color-secundario);
+    }
+}

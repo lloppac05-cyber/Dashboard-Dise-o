@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Dashboard de Cursos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" 
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" 
+          crossorigin="anonymous" 
+          referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="">Inicio</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="grid">
+            <section class="inicio" id="eslogan">
+                <div class="eslogan">
+                    <p>Tu puedes ser, lo que quieras ser</p>
+                    <p class="fechaInicio">Desde 2025</p>
+                </div>
+            </section>
+
+            <section id="cursos" class="cursos">
+                <h2>Nuestros Cursos</h2>
+                <div class="cards">
+                    <article class="favorito tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <div class="iconos-fav">
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fas fa-rocket card__icon"></i>
+                                </div>
+                                <h3>Desarrollo Web</h3>
+                                <p>Domina front-end (HTML, CSS) y back-end (Node/PHP)</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button> 
+                            </div>
+
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong>100 horas</p>
+                                <p><strong>Contenido: </strong> HTML, CSS, PHP ...</p>
+                                <p>Presencial, online o semipresencial</p>
+                                <p><strong>Plazas: </strong> 50 plazas disponibles</p>
+                                <p><strong>Comienzo: </strong> 15 enero 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button> 
+                            </div>
+                        </div>
+                    </article>
+
+                    
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-palette card__icon"></i>
+                                <h3>Diseño</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button> 
+                            </div>
+
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 50 horas</p>
+                                <p><strong>Contenido: </strong> canva y css</p>
+                                <p>Presencial, online o semipresencial</p>
+                                <p><strong>Plazas: </strong> 20 plazas disponibles</p>
+                                <p><strong>Comienzo: </strong> 15 febrero 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button> 
+                            </div>
+                        </div>
+                    </article>
+
+                    
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-database card__icon"></i>
+                                <h3>Base de datos</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button>
+                            </div>
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 60 horas</p>
+                                <p><strong>Contenido: </strong> SQL, MariaDB y Oracle</p>
+                                <p>Presencial, semipresencial u online.</p>
+                                <p><strong>Plazas: </strong> 20 plazas disponibles</p>
+                                <p><strong>Comienzo: </strong> 15 marzo 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-laptop-code card__icon"></i>
+                                <h3>JavaScript y React</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button>
+                            </div>
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 80 horas</p>
+                                <p><strong>Contenido: </strong> JavaScript plano y react</p>
+                                <p>Presencial, semipresencial u online</p>
+                                <p><strong>Plazas: </strong> 15 plazas</p>
+                                <p><strong>Comienzo: </strong> 5 abril 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-shield-alt card__icon"></i>
+                                <h3>Ciberseguridad</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button>
+                            </div>
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 140 horas</p>
+                                <p><strong>Contenido: </strong> Hacking ético y VPN</p>
+                                <p>Presencial</p>
+                                <p><strong>Plazas: </strong> 10 plazas</p>
+                                <p><strong>Comienzo: </strong> 2 mayo 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-chart-line card__icon"></i>
+                                <h3>Marketing Digital</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button>
+                            </div>
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 50 horas</p>
+                                <p><strong>Contenido: </strong> redes sociales y analítica web</p>
+                                <p>Online o semipresencial</p>
+                                <p><strong>Plazas: </strong> 25 plazas</p>
+                                <p><strong>Comienzo: </strong> 29 mayo 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-camera card__icon"></i>
+                                <h3>Edición de Video</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button>
+                            </div>
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 30 horas</p>
+                                <p><strong>Contenido: </strong> DaVinci</p>
+                                <p>Presencial</p>
+                                <p><strong>Plazas: </strong> 20 plazas</p>
+                                <p><strong>Comienzo: </strong> 3 junio 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button>
+                            </div>
+                        </div>
+                    </article>
+                    
+
+                    <article class="tarjeta-volteable">
+                        <div class="interior">
+                            <div class="frontal">
+                                <i class="fas fa-robot card__icon"></i>
+                                <h3>Fundamentos de IA</h3>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">+ info</button>
+                            </div>
+                            <div class="dorsal">
+                                <h3>Detalles del Curso</h3>
+                                <p><strong>Duración: </strong> 70 horas</p>
+                                <p><strong>Contenido: </strong> Gemini y ChatGpt</p>
+                                <p>Presencial</p>
+                                <p><strong>Plazas: </strong> 10 plazas</p>
+                                <p><strong>Comienzo: </strong> 21 junio 2026</p>
+                                <button onclick="this.closest('.tarjeta-volteable').classList.toggle('volteada')">- info</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p><i class="fa-regular fa-copyright"></i> 2025 Dashboard de Cursos</p>
+        <div class="enlaces-redes-sociales">
+            <a href="https://www.instagram.com/laurii_645?igsh=Z2V0dmJoYnRmdThx" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@aviariodayla?_r=1&_t=ZN-929eDwfGjcU" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://github.com/lloppac05-cyber" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
